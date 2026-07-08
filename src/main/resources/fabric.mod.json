@@ -2,15 +2,11 @@
 	"schemaVersion": 1,
 	"id": "netherwartguardian",
 	"version": "${version}",
-	"name": "netherwartguardian",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Nether Wart Guardian",
+	"description": "Protects against immature Nether Wart being broken unless you really mean it!",
 	"authors": [
-		"Me!"
+		"Devy4304"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
 	"license": "CC0-1.0",
 	"icon": "assets/netherwartguardian/icon.png",
 	"environment": "*",
