@@ -3,7 +3,7 @@
 	"id": "netherwartguardian",
 	"version": "${version}",
 	"name": "Nether Wart Guardian",
-	"description": "Protects against immature Nether Wart being broken unless you really mean it!",
+	"description": "Protects against immature Nether Wart (and now other crops) being broken unless you really mean it!",
 	"authors": [
 		"Devy4304"
 	],
@@ -13,12 +13,17 @@
 	"entrypoints": {
 		"main": [
 			"devy4304.netherwartguardian.Netherwartguardian"
+		],
+		"modmenu": [
+			"devy4304.netherwartguardian.ModMenuIntegration"
 		]
 	},
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.1.1",
 		"java": ">=25",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": ">=3.9.5+26.1-fabric"
+
 	}
 }
